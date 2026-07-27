@@ -18,3 +18,16 @@ or automation tool, feel free to reach out me directly
 via social media:
 
 # -Discord: nomoneyman0
+
+---
+
+> 💡 Note: Custom DLLs are developed upon request
+and delivered directly to project owners.
+
+---
+
+## 📜 License & Usage
+
+All project consepts and snowcased architectures in this
+repository are created by me (Aether). Unauthorized distribution
+or copying of the snowcase structure without permission is allowed.
