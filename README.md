@@ -17,4 +17,4 @@ If you need a custom DLL for your software, game project
 or automation tool, feel free to reach out me directly
 via social media:
 
--**Discord:**nomoneyman0
+# -Discord: nomoneyman0
